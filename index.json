@@ -49153,8 +49153,287 @@
    "page": "https://pixabay.com/photos/sunrise-boat-dawn-morning-sea-sky-10467567/",
    "provider": "pixabay",
    "added": "2026-11-23"
+  },
+  {
+   "id": "pixabay_10582722",
+   "slug": "walk",
+   "ko": [
+    "걷기",
+    "산책",
+    "운동",
+    "공원"
+   ],
+   "query": "asian woman walking park evening",
+   "path": "photos/walk/pixabay_10582722.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "sunset, silhouette, reflection, golden hour, dramatic sky, horizon, water surface, calm, peaceful, solitude, scenic view, minimalism, atmospheric, nature, outdoor, orange sky",
+   "credit": "Shimabdinzade",
+   "page": "https://pixabay.com/photos/sunset-silhouette-reflection-10582722/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_2959226",
+   "slug": "exercise",
+   "ko": [
+    "헬스",
+    "근력",
+    "스트레칭",
+    "요가"
+   ],
+   "query": "yoga mat morning",
+   "path": "photos/exercise/pixabay_2959226.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "yoga, asana, pose, hatha, woman, girl, stretching, fitness, sports, flexible, person, international yoga day, yoga, yoga, yoga, yoga, yoga",
+   "credit": "AndiP",
+   "page": "https://pixabay.com/photos/yoga-asana-pose-hatha-woman-girl-2959226/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10577495",
+   "slug": "eye_dental",
+   "ko": [
+    "눈",
+    "치아",
+    "치과",
+    "시력"
+   ],
+   "query": "dentist chair",
+   "path": "photos/eye_dental/pixabay_10577495.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "dental clinic, dental examination, patient, dental hygienist, tooth, tooth decay, dentist, dental care, healthcare, dentistry, dental equipment, medical gloves, procedure, professional, medical setting, dental treatment",
+   "credit": "Vera_Dental_Care",
+   "page": "https://pixabay.com/photos/dental-clinic-dental-examination-10577495/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_3371665",
+   "slug": "cleaning",
+   "ko": [
+    "청소",
+    "살림",
+    "세탁",
+    "정리",
+    "곰팡이"
+   ],
+   "query": "organized closet wardrobe",
+   "path": "photos/cleaning/pixabay_3371665.jpg",
+   "w": 1280,
+   "h": 1013,
+   "alt": "wardrobe, stock, load, fashion, clothing, sale, textile, cotton, textiles, twisted, colour, shelf, fashionable, woman, modern, elegant, design, trousers",
+   "credit": "moritz320",
+   "page": "https://pixabay.com/photos/wardrobe-stock-load-fashion-3371665/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_6531099",
+   "slug": "weather",
+   "ko": [
+    "날씨",
+    "비",
+    "눈",
+    "한파",
+    "미세먼지"
+   ],
+   "query": "windy autumn street",
+   "path": "photos/weather/pixabay_6531099.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "paragliding, recreation, adventure, nature, leisure, beach, clouds, sea, ocean, travel, seascape, scenic, horizon, waves, outdoors",
+   "credit": "fleglsebastian7",
+   "page": "https://pixabay.com/photos/paragliding-recreation-adventure-6531099/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_3530785",
+   "slug": "digital",
+   "ko": [
+    "스마트폰",
+    "앱",
+    "온라인",
+    "보안",
+    "결제"
+   ],
+   "query": "online shopping laptop",
+   "path": "photos/digital/pixabay_3530785.jpg",
+   "w": 1280,
+   "h": 814,
+   "alt": "ecommerce, shopping, cart, buying, cost, effect, engine, marketing, laptop, pay, paying, power, retailer, sales, services, shop, product, retail, price, market, sell, business, seller, purchase, computer, ecommerce, ecommerce, ecommerce, ecommerce, ecommerce",
+   "credit": "Mohamed_hassan",
+   "page": "https://pixabay.com/photos/ecommerce-shopping-cart-buying-3530785/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10559116",
+   "slug": "office",
+   "ko": [
+    "직장인",
+    "출근",
+    "사무실",
+    "재택",
+    "커피"
+   ],
+   "query": "tired worker evening",
+   "path": "photos/office/pixabay_10559116.jpg",
+   "w": 1280,
+   "h": 820,
+   "alt": "man, carrying sack, sack on head, farmworker, worker, hard work, rural, agriculture, black and white, monochrome, traditional clothing, lungi, outdoors, nature, natural environment, walking, rural life, labor, strength, portrait",
+   "credit": "dhatchina",
+   "page": "https://pixabay.com/photos/man-carrying-sack-sack-on-head-10559116/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10412448",
+   "slug": "holiday",
+   "ko": [
+    "명절",
+    "크리스마스",
+    "연말",
+    "선물",
+    "새해"
+   ],
+   "query": "christmas tree lights home",
+   "path": "photos/holiday/pixabay_10412448.jpg",
+   "w": 1280,
+   "h": 720,
+   "alt": "christmas, rabbit, sleeping, fur, ears, winter, calm, gifts, decoration, fireplace, christmas tree, lights, gentle, warmth, festive, atmosphere, home, relaxation, hand-knit blanket, cozy",
+   "credit": "GGovastki",
+   "page": "https://pixabay.com/photos/christmas-rabbit-sleeping-fur-ears-10412448/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10582024",
+   "slug": "duty_free",
+   "ko": [
+    "면세",
+    "면세점",
+    "면세쇼핑",
+    "향수",
+    "명품"
+   ],
+   "query": "perfume bottles store",
+   "path": "photos/duty_free/pixabay_10582024.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "perfume, perfume bottle, glass bottle, crystal, purple, luxury, antique, glass stopper, flacon, cosmetic, scent, elegance, beauty, design, decorative, art deco",
+   "credit": "u_1vi1uevcha",
+   "page": "https://pixabay.com/photos/perfume-perfume-bottle-glass-bottle-10582024/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10582034",
+   "slug": "duty_free",
+   "ko": [
+    "면세",
+    "면세점",
+    "면세쇼핑",
+    "향수",
+    "명품"
+   ],
+   "query": "perfume bottles store",
+   "path": "photos/duty_free/pixabay_10582034.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "perfume, perfume bottle, flacon, packaging, minimalist, transparent, glass, crystal, geometric, elegant, luxury, modern, cosmetics, advertising, product, design",
+   "credit": "u_1vi1uevcha",
+   "page": "https://pixabay.com/photos/perfume-perfume-bottle-flacon-10582034/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10582025",
+   "slug": "duty_free",
+   "ko": [
+    "면세",
+    "면세점",
+    "면세쇼핑",
+    "향수",
+    "명품"
+   ],
+   "query": "perfume bottles store",
+   "path": "photos/duty_free/pixabay_10582025.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "perfume bottle, atomizer, vintage, antique, bulb pump, tassel, floral pattern, carving, black background, golden, luxury, decorative, ornate, elegant, retro design, scent",
+   "credit": "u_1vi1uevcha",
+   "page": "https://pixabay.com/photos/perfume-bottle-atomizer-vintage-10582025/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_10582023",
+   "slug": "duty_free",
+   "ko": [
+    "면세",
+    "면세점",
+    "면세쇼핑",
+    "향수",
+    "명품"
+   ],
+   "query": "perfume bottles store",
+   "path": "photos/duty_free/pixabay_10582023.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "perfume, heart shape, rose, rose flower, beautiful flowers, watercolor, pink, flower, vintage, romantic, crystal stopper, fragrance, nature, feminine, flower wallpaper, spring, flower background, gift, love, luxury, aesthetic",
+   "credit": "u_1vi1uevcha",
+   "page": "https://pixabay.com/photos/perfume-heart-shape-rose-watercolor-10582023/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_2463798",
+   "slug": "currency",
+   "ko": [
+    "환전",
+    "엔화",
+    "환율",
+    "외화",
+    "달러",
+    "해외결제"
+   ],
+   "query": "money exchange counter",
+   "path": "photos/currency/pixabay_2463798.jpg",
+   "w": 1280,
+   "h": 701,
+   "alt": "stock, trading, financial, finance, business, data, investment, market, money, exchange, trade, profit, economy, stockmarket, forex, commercial, funds, currency, bank, rate, stock, stock, trading, trading, trading, trading, investment, trade, economy, economy, stockmarket, stockmarket, stockmarket, stockmarket, forex, forex, forex, forex, forex",
+   "credit": "AhmadArdity",
+   "page": "https://pixabay.com/photos/stock-trading-financial-finance-2463798/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_1839974",
+   "slug": "overseas_travel",
+   "ko": [
+    "해외여행",
+    "동남아",
+    "유럽",
+    "휴양지",
+    "베트남",
+    "태국"
+   ],
+   "query": "paris eiffel tower",
+   "path": "photos/overseas_travel/pixabay_1839974.jpg",
+   "w": 1280,
+   "h": 851,
+   "alt": "eiffel tower, france, landmark, map, miniature, navigation, paris, travel, close up, trip, eiffel tower, france, france, france, paris, paris, paris, paris, paris",
+   "credit": "Pexels",
+   "page": "https://pixabay.com/photos/eiffel-tower-france-landmark-map-1839974/",
+   "provider": "pixabay",
+   "added": "2026-11-30"
   }
  ],
- "updated": "2026-11-23 00:38",
- "count": 2458
+ "updated": "2026-11-30 01:48",
+ "count": 2472
 }
