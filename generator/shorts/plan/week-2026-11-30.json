@@ -1,6 +1,6 @@
 {
  "week_start": "2026-11-30",
- "status": "proposed",
+ "status": "selected",
  "proposed_at": "2026-11-30T07:58:00+09:00",
  "deadline": "2026-11-30T12:00:00+09:00",
  "need_reels": 7,
@@ -470,6 +470,121 @@
  "no_auto_select": [
   8
  ],
- "selected": null,
- "schedule": null
+ "selected": {
+  "reels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9
+  ],
+  "carousels": [
+   1,
+   2,
+   6
+  ],
+  "reply": null,
+  "auto": true,
+  "selected_at": "2026-11-30T12:12:00+09:00",
+  "note": "12시 마감까지 답장 없음(12:09 poll, 메시지 0건). 점수 순 자동 선택: 9점 4편(1,2,3,4), 8점 중 5·7, 새 영역 3편을 맞추려 8점 6번 대신 7점 9번(새 영역·새 컨셉, 6번은 오늘 아침 캐러셀 c14와 같은 자료). 같은 영역 2편 이하, 새 영역 3편(1,7,9), 새 컨셉 2편(1 속설 판정형, 9 증권 한 줄 찾기형). 8번은 no_auto_select로 제외. 예비 릴스는 6번(점수 8). 시각 실험 OK 답장 없음이라 시각 실험은 적용 안 함",
+  "carousel_days": [
+   {
+    "date": "2026-12-02",
+    "day": "수",
+    "carousel": 2
+   },
+   {
+    "date": "2026-12-04",
+    "day": "금",
+    "carousel": 1
+   },
+   {
+    "date": null,
+    "day": "예비",
+    "carousel": 6,
+    "note": "월요일 자리는 07:16에 c14 발송으로 사용됨. 8점 동점 중 마감(12월 18일)이 있는 6번을 예비로"
+   }
+  ]
+ },
+ "schedule": [
+  {
+   "date": "2026-11-30",
+   "day": "월",
+   "time": "13:00",
+   "reel": 4,
+   "title": "청구하지 않은 실손보험금 추정 1조원과 청구 기한 3년",
+   "format": "lock",
+   "experiment": "",
+   "status": "scheduled",
+   "note": "시의성(11/19 금융위 발표), 오늘 바로 제작"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "화",
+   "time": "13:00",
+   "reel": 5,
+   "title": "희귀·중증난치 산정특례 본인부담률 10%에서 7%로 인하(12월 진료분부터 추진)",
+   "format": "receipt",
+   "experiment": "",
+   "status": "scheduled",
+   "note": "12월 1일 시행 제도. precheck: 시행령 공포와 시행 확인 안 되면 예비 6번으로"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "수",
+   "time": "13:00",
+   "reel": 1,
+   "title": "유튜브에 도는 증여세 속설을 국세청 자료로 판정(엄마 카드, 생활비 메모 이체)",
+   "format": "note_dark",
+   "experiment": "",
+   "status": "scheduled",
+   "note": "새 컨셉 1(속설 판정형)"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "목",
+   "time": "13:00",
+   "reel": 3,
+   "title": "직업이 바뀐 것을 알리지 않아 사망보험금 1억5천만원이 걸린 대법원 사건",
+   "format": "note_dark",
+   "experiment": "design",
+   "status": "scheduled",
+   "note": "실험 디자인(첫 화면 빨간 띠 경고 한 줄)"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "금",
+   "time": "13:00",
+   "reel": 9,
+   "title": "자동차보험 대물배상 한도 분포와 의무 한도",
+   "format": "lock",
+   "experiment": "",
+   "status": "scheduled",
+   "note": "새 컨셉 2(증권 한 줄 찾기형)"
+  },
+  {
+   "date": "2026-12-05",
+   "day": "토",
+   "time": "13:00",
+   "reel": 2,
+   "title": "돌아가시기 전 통장에서 뺀 돈의 상속 추정 기준(1년 내 2억원, 2년 내 5억원)",
+   "format": "note_light",
+   "experiment": "flow",
+   "status": "scheduled",
+   "note": "실험 문장 흐름(마무리를 첫 화면 답 한 문장으로 다시)"
+  },
+  {
+   "date": "2026-12-06",
+   "day": "일",
+   "time": "13:00",
+   "reel": 7,
+   "title": "첫 자동차보험에서 인정받는 운전 경력 5가지",
+   "format": "note_dark",
+   "experiment": "",
+   "status": "scheduled",
+   "note": "한 장 목록형 두 번째 판정"
+  }
+ ]
 }
