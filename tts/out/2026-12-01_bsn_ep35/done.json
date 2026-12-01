@@ -1,0 +1,1 @@
+{"id": "2026-12-01_bsn_ep35", "ok": false, "error": "Command '['edge-tts', '--voice', 'ko-KR-HyunsuMultilingualNeural', '--rate', '+15%', '--pitch', '+0Hz', '--text', '희귀·난치질환 병원비, 오늘 진료분부터 깎입니다.', '--write-media', '/home/runner/work/insu-photobank/insu-photobank/tts/out/2026-12-01_bsn_ep35/01.mp3']' returned non-zero exit status 1."}
