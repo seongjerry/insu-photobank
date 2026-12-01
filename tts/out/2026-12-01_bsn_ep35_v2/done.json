@@ -1,0 +1,1 @@
+{"id": "2026-12-01_bsn_ep35_v2", "ok": false, "error": "Command '['edge-tts', '--voice', 'ko-KR-HyunsuMultilingualNeural', '--rate', '+15%', '--pitch', '+0Hz', '--text', '근데 하나도 안 깎이는 돈이 있어요. 그게 뭔지는 끝에서 알려 드릴게요.', '--write-media', '/home/runner/work/insu-photobank/insu-photobank/tts/out/2026-12-01_bsn_ep35_v2/02.mp3']' returned non-zero exit status 1."}
