@@ -501,7 +501,10 @@
    {
     "date": "2026-12-04",
     "day": "금",
-    "carousel": 1
+    "carousel": 1,
+    "status": "produced",
+    "ep": "c16",
+    "produced_at": "2026-12-04T07:20:00+09:00"
    },
    {
     "date": null,
