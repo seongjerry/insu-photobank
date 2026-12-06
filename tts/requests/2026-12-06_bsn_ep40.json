@@ -1,0 +1,9 @@
+{
+ "id": "2026-12-06_bsn_ep40",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+10%",
+ "pitch": "+0Hz",
+ "segments": [
+  {"n": 1, "text": "첫 차 보험료, 이 다섯 줄 중 하나만 있어도 깎일 수 있어요."}
+ ]
+}
