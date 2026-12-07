@@ -49432,8 +49432,128 @@
    "page": "https://pixabay.com/photos/eiffel-tower-france-landmark-map-1839974/",
    "provider": "pixabay",
    "added": "2026-11-30"
+  },
+  {
+   "id": "pixabay_3553814",
+   "slug": "dementia",
+   "ko": [
+    "치매",
+    "기억",
+    "간병",
+    "요양"
+   ],
+   "query": "elderly confused window",
+   "path": "photos/dementia/pixabay_3553814.jpg",
+   "w": 1280,
+   "h": 854,
+   "alt": "person, man, woman, people, couple, elderly, cycling, together, two, side by side, exercise, lifestyle, healthy, motion, destination, sunny day, nature, summer, editorial",
+   "credit": "MabelAmber",
+   "page": "https://pixabay.com/photos/person-man-woman-people-couple-3553814/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_10594081",
+   "slug": "dementia",
+   "ko": [
+    "치매",
+    "기억",
+    "간병",
+    "요양"
+   ],
+   "query": "caregiver elderly asian",
+   "path": "photos/dementia/pixabay_10594081.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "healthcare, caregiver, elderly, hospital, hospice, compassion, comfort, nursing, hand holding, palliative care, aging, rubber, kindness, support, security, patient care, hand, elder care, presence, gentleness, black-and-white",
+   "credit": "erwinbosman",
+   "page": "https://pixabay.com/photos/healthcare-caregiver-elderly-10594081/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_10593716",
+   "slug": "home_heating",
+   "ko": [
+    "난방",
+    "보일러",
+    "겨울집",
+    "난방비",
+    "보온"
+   ],
+   "query": "cozy winter living room blanket",
+   "path": "photos/home_heating/pixabay_10593716.jpg",
+   "w": 1280,
+   "h": 543,
+   "alt": "christmas, puppy, dog, retriever, gifts, cute, scarf, blanket, winter, decoration, cozy, red, luxurious, pet, peaceful, sleep, christmas tree, comfort, animal, companionship, furry friend",
+   "credit": "Suraajm20",
+   "page": "https://pixabay.com/photos/christmas-puppy-dog-retriever-10593716/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_10583817",
+   "slug": "cooking",
+   "ko": [
+    "요리",
+    "레시피",
+    "주방",
+    "반찬",
+    "밥상"
+   ],
+   "query": "cooking pan kitchen",
+   "path": "photos/cooking/pixabay_10583817.jpg",
+   "w": 1280,
+   "h": 714,
+   "alt": "turkey, baking, traditional, homemade, countertop, cooking, kitchen, juicy, goose, oven, oven mitts, joyful, baking tray, recipe, thanksgiving, smile, success, hearty, feast, delicious",
+   "credit": "flutie8211",
+   "page": "https://pixabay.com/photos/turkey-baking-traditional-homemade-10583817/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_10593838",
+   "slug": "cooking",
+   "ko": [
+    "요리",
+    "레시피",
+    "주방",
+    "반찬",
+    "밥상"
+   ],
+   "query": "rice bowl chopsticks",
+   "path": "photos/cooking/pixabay_10593838.jpg",
+   "w": 1280,
+   "h": 905,
+   "alt": "japanese food, breakfast, hand drawn, traditional, meal, rice, soup, fish, omelet, teapot, tea, chopsticks, sketch, asian food, cuisine, tea set, food set, nature, bamboo",
+   "credit": "Junaedhossain1122",
+   "page": "https://pixabay.com/photos/japanese-food-breakfast-hand-drawn-10593838/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_4647408",
+   "slug": "japan_travel",
+   "ko": [
+    "일본",
+    "일본여행",
+    "도쿄",
+    "오사카",
+    "교토",
+    "후쿠오카",
+    "삿포로"
+   ],
+   "query": "japanese ramen shop",
+   "path": "photos/japan_travel/pixabay_4647408.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "ramen, instant noodles, japanese ramen, lamen, soy if, restaurant, korean food, food photography, mukbang, delicious, cooking, if the, ramen, ramen, ramen, ramen, instant noodles, instant noodles, japanese ramen, japanese ramen, japanese ramen, japanese ramen, japanese ramen, lamen, korean food, mukbang",
+   "credit": "allybally4b",
+   "page": "https://pixabay.com/photos/ramen-instant-noodles-japanese-ramen-4647408/",
+   "provider": "pixabay",
+   "added": "2026-12-07"
   }
  ],
- "updated": "2026-11-30 01:48",
- "count": 2472
+ "updated": "2026-12-07 01:43",
+ "count": 2478
 }
