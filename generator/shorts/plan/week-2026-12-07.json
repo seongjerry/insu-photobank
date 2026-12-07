@@ -1,6 +1,6 @@
 {
  "week_start": "2026-12-07",
- "status": "proposed",
+ "status": "selected",
  "proposed_at": "2026-12-07T07:58:00+09:00",
  "deadline": "2026-12-07T12:00:00+09:00",
  "need_reels": 7,
@@ -464,6 +464,130 @@
  "no_auto_select": [
   10
  ],
- "selected": null,
- "schedule": null
+ "selected": {
+  "reels": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "carousels": [
+   1,
+   2,
+   3
+  ],
+  "reply": null,
+  "auto": true,
+  "selected_at": "2026-12-07T12:15:00+09:00",
+  "note": "12시 마감까지 답장 없음(12:09 poll, 메시지 0건). 점수 순 자동 선택: 9점 1·2·3, 8점 4·5·6·7(8점 동점 중 번호 순, 11번은 예비). 같은 영역 2편 이하(모두 1편), 새 영역 5편(2,3,4,6,7), 새 컨셉 2편(6 같은 사고 다른 결론 세 건 묶음, 7 과실 비율 맞히기). 10번은 no_auto_select로 제외. 예비 릴스는 11번(점수 8), 그다음 8·9번. 시각 실험 OK 답장 없음이라 시각 실험은 적용 안 함",
+  "carousel_days": [
+   {
+    "date": "2026-12-09",
+    "day": "수",
+    "carousel": 1,
+    "status": "pending"
+   },
+   {
+    "date": "2026-12-11",
+    "day": "금",
+    "carousel": 2,
+    "status": "pending"
+   },
+   {
+    "date": null,
+    "day": "예비",
+    "carousel": 3,
+    "note": "월요일 자리는 07:15에 c17 발송으로 사용됨. 8점 동점 중 번호 순"
+   }
+  ]
+ },
+ "schedule": [
+  {
+   "date": "2026-12-07",
+   "day": "월",
+   "time": "13:00",
+   "reel": 3,
+   "title": "전세 계약이 일찍 끝났을 때 전세 보증보험료 일할 환급(금감원 11월 30일 발표)",
+   "format": "lock",
+   "experiment": "",
+   "status": "pending",
+   "note": "오늘 12시 자동 선택 직후 제작. 11/30 금감원 발표, 시의성",
+   "voice": "ko-KR-SunHiNeural"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "화",
+   "time": "13:00",
+   "reel": 5,
+   "title": "퇴사 뒤 오른 건강보험료, 조정 신청과 임의계속가입",
+   "format": "receipt",
+   "experiment": "",
+   "status": "pending",
+   "note": "조정 신청 12월 10일 기한 전에. precheck: 두 번째 출처 없으면 날짜 빼고 제작",
+   "voice": "ko-KR-SunHiNeural"
+  },
+  {
+   "date": "2026-12-09",
+   "day": "수",
+   "time": "13:00",
+   "reel": 2,
+   "title": "연금저축·IRP 12월 31일 납입분까지 세액공제, 총급여 기준으로 갈리는 환급액",
+   "format": "note_light",
+   "experiment": "flow",
+   "status": "pending",
+   "note": "실험 문장 흐름(훅 바로 다음 문장에서 시청자에게 되묻기). 12월 31일 납입 기한",
+   "voice": "ko-KR-InJoonNeural"
+  },
+  {
+   "date": "2026-12-10",
+   "day": "목",
+   "time": "13:00",
+   "reel": 1,
+   "title": "부모님께 빌린 돈과 차용증, 국세청 자료로 판정",
+   "format": "note_dark",
+   "experiment": "",
+   "status": "pending",
+   "note": "precheck: 적정 이자율·기준 금액 국세청 원문 확인",
+   "voice": "ko-KR-SunHiNeural"
+  },
+  {
+   "date": "2026-12-11",
+   "day": "금",
+   "time": "13:00",
+   "reel": 4,
+   "title": "세 든 가게 화재와 건물주 보험사의 구상 청구, 대법원 2024다324200",
+   "format": "note_dark",
+   "experiment": "design",
+   "status": "pending",
+   "note": "실험 디자인(첫 화면 빨간 띠 경고 한 줄)",
+   "voice": "ko-KR-InJoonNeural"
+  },
+  {
+   "date": "2026-12-12",
+   "day": "토",
+   "time": "13:00",
+   "reel": 6,
+   "title": "개 사고 세 건의 금액과 차이를 만든 한 가지",
+   "format": "note_dark",
+   "experiment": "",
+   "status": "pending",
+   "note": "새 컨셉 1. precheck: 사건별 두 번째 출처",
+   "voice": "ko-KR-InJoonNeural"
+  },
+  {
+   "date": "2026-12-13",
+   "day": "일",
+   "time": "13:00",
+   "reel": 7,
+   "title": "스키장 충돌 사고 책임 비율, 전주지법 2024나11996",
+   "format": "note_light",
+   "experiment": "",
+   "status": "pending",
+   "note": "새 컨셉 2. precheck: 판결 두 번째 출처, 안 되면 예비 11번",
+   "voice": "ko-KR-SunHiNeural"
+  }
+ ]
 }
