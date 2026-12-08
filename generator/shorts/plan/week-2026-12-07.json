@@ -488,7 +488,9 @@
     "date": "2026-12-09",
     "day": "수",
     "carousel": 1,
-    "status": "pending"
+    "status": "produced",
+    "ep": "c18",
+    "note": "판매수수료 분급 대신 부양가족 소득요건 완화(12.2 통과)로 교체"
    },
    {
     "date": "2026-12-11",
