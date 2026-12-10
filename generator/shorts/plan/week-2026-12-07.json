@@ -496,7 +496,9 @@
     "date": "2026-12-11",
     "day": "금",
     "carousel": 2,
-    "status": "pending"
+    "status": "produced",
+    "ep": "c19",
+    "note": "c18에서 예고한 주제. 빌라 한도 126%는 담보인정비율 하향 추진 중이라 현재 기준 재확인이 안 돼 제외"
    },
    {
     "date": null,
