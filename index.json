@@ -49552,8 +49552,327 @@
    "page": "https://pixabay.com/photos/ramen-instant-noodles-japanese-ramen-4647408/",
    "provider": "pixabay",
    "added": "2026-12-07"
+  },
+  {
+   "id": "pixabay_2032302",
+   "slug": "sleep",
+   "ko": [
+    "수면",
+    "불면",
+    "잠",
+    "침대",
+    "밤"
+   ],
+   "query": "asian woman sleeping bed",
+   "path": "photos/sleep/pixabay_2032302.jpg",
+   "w": 1280,
+   "h": 830,
+   "alt": "baby, girl, newborn, newborn baby, baby girl, asleep, sleeping, sleeping baby, baby portrait, infant, cute, little baby, adorable, portrait, bed, crib, baby crib, baby photoshoot, baby, baby, baby, baby, baby, baby girl, baby girl, baby girl",
+   "credit": "Virvoreanu-Laurentiu",
+   "page": "https://pixabay.com/photos/baby-girl-newborn-newborn-baby-2032302/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10599553",
+   "slug": "hospital",
+   "ko": [
+    "병원",
+    "진료",
+    "의사",
+    "검진"
+   ],
+   "query": "asian doctor patient consultation",
+   "path": "photos/hospital/pixabay_10599553.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "nurse, female doctor, stethoscope, healthcare, medical, patient, clinic, health, diagnosis, hospital, care, medical record, diagnostics, writing, medical care, woman, nursing, taking notes, care assistant, scrubs",
+   "credit": "erwinbosman",
+   "page": "https://pixabay.com/photos/nurse-female-doctor-stethoscope-10599553/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10595409",
+   "slug": "hospital",
+   "ko": [
+    "병원",
+    "진료",
+    "의사",
+    "검진"
+   ],
+   "query": "asian doctor patient consultation",
+   "path": "photos/hospital/pixabay_10595409.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "doctor, patient, healthcare, empathy, support, comfort, holding hands, clinic, consultation, medicine, care, compassion, stethoscope, physician, trust, hospital, appointment, therapy, professional, diagnosis",
+   "credit": "erwinbosman",
+   "page": "https://pixabay.com/photos/doctor-patient-healthcare-empathy-10595409/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10607200",
+   "slug": "cancer",
+   "ko": [
+    "암",
+    "항암",
+    "종양",
+    "검사"
+   ],
+   "query": "hospital bed patient window",
+   "path": "photos/cancer/pixabay_10607200.jpg",
+   "w": 1280,
+   "h": 859,
+   "alt": "nurse, patient, hospital, healthcare, compassion, hands, holding hands, care, doctor, senior, older adult, clinic, medicine, support, empathy, stethoscope, comfort, medical, caregiver, illness",
+   "credit": "erwinbosman",
+   "page": "https://pixabay.com/photos/nurse-patient-hospital-healthcare-10607200/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10596428",
+   "slug": "food",
+   "ko": [
+    "식단",
+    "음식",
+    "채소",
+    "다이어트"
+   ],
+   "query": "vegetables bowl",
+   "path": "photos/food/pixabay_10596428.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "garlic, ceramic bowl, dark background, still life, white paper wrapping, root vegetable, rustic look, muted lighting, simplicity, culinary tradition, peeling garlic, kitchen table, food photography, garlic flavor, composition, dark ambiance, single garlic, shade of grey, delicate",
+   "credit": "Bluesnap",
+   "page": "https://pixabay.com/photos/garlic-ceramic-bowl-dark-background-10596428/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10606846",
+   "slug": "money",
+   "ko": [
+    "돈",
+    "병원비",
+    "비용",
+    "지갑"
+   ],
+   "query": "hospital bill calculator",
+   "path": "photos/money/pixabay_10606846.jpg",
+   "w": 1280,
+   "h": 720,
+   "alt": "money transfer, budget, debt, despair, inflation, spreadsheet, calculator, office, man, emotions, rent, electricity bill, groceries, receipts, stress, cost of living, personal finance, recession, household, economy, anxiety",
+   "credit": "PixelWanderer",
+   "page": "https://pixabay.com/photos/money-transfer-budget-debt-despair-10606846/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10606851",
+   "slug": "money",
+   "ko": [
+    "돈",
+    "병원비",
+    "비용",
+    "지갑"
+   ],
+   "query": "hospital bill calculator",
+   "path": "photos/money/pixabay_10606851.jpg",
+   "w": 1280,
+   "h": 720,
+   "alt": "couple, financial stress, unpaid bills, laptop, calculator, kitchen table, expenses, home budget, inflation, cost of living, crisis, night, paperwork, economy, stressed, personal finance, spreadsheet, mortgage, payment due, debt",
+   "credit": "PixelWanderer",
+   "page": "https://pixabay.com/photos/couple-financial-stress-unpaid-bills-10606851/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10609803",
+   "slug": "home_heating",
+   "ko": [
+    "난방",
+    "보일러",
+    "겨울집",
+    "난방비",
+    "보온"
+   ],
+   "query": "frosted window winter morning",
+   "path": "photos/home_heating/pixabay_10609803.jpg",
+   "w": 1280,
+   "h": 714,
+   "alt": "book, window, mug, coffee, drink, cosy, pillow, knit, steam, winter, coffee cup, cozy nook, comfortable, calm, soft blanket, warmth, pleasant, tea, reading, winter scene, homely atmosphere",
+   "credit": "VIMAG",
+   "page": "https://pixabay.com/photos/book-window-mug-coffee-drink-cosy-10609803/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_1872195",
+   "slug": "cleaning",
+   "ko": [
+    "청소",
+    "살림",
+    "세탁",
+    "정리",
+    "곰팡이"
+   ],
+   "query": "kitchen sink cleaning",
+   "path": "photos/cleaning/pixabay_1872195.jpg",
+   "w": 1280,
+   "h": 720,
+   "alt": "kitchen, dining table, floor, space, kitchen, kitchen, kitchen, kitchen, kitchen",
+   "credit": "manbob86",
+   "page": "https://pixabay.com/photos/kitchen-dining-table-floor-space-1872195/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_968302",
+   "slug": "saving",
+   "ko": [
+    "생활비",
+    "절약",
+    "가계부",
+    "장보기",
+    "할인"
+   ],
+   "query": "piggy bank coins",
+   "path": "photos/saving/pixabay_968302.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "piggy bank, savings, coins, cash, penny bank, money box, thrift, finance, earnings, retirement, investment, pension, wealth, loose change, currency, economy, financial, money, save, coinage, success, budget, investing, hoard, fund, banking, glass, collect, cent, prosperity, jar, jam jar, piggy bank, piggy bank, retirement, retirement, retirement, pension, budget, budget, budget, budget, budget, fund",
+   "credit": "stevepb",
+   "page": "https://pixabay.com/photos/piggy-bank-savings-coins-cash-968302/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_1928419",
+   "slug": "documents",
+   "ko": [
+    "서류",
+    "신청",
+    "지원금",
+    "제도",
+    "행정"
+   ],
+   "query": "calendar planner schedule",
+   "path": "photos/documents/pixabay_1928419.jpg",
+   "w": 1280,
+   "h": 812,
+   "alt": "agenda, screen, social, phone, mobile, technology, editorial staff, application, smartphone, internet, business, from friends, tap on, media, communication, smart, digital, hotel, desk, send, computer, tablet, marketing, office, calendar, schedule, year, date, meeting, time, daily, plan, schema, new, template, calendar, calendar, calendar, calendar, calendar",
+   "credit": "geralt",
+   "page": "https://pixabay.com/photos/agenda-screen-social-phone-mobile-1928419/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_814952",
+   "slug": "office",
+   "ko": [
+    "직장인",
+    "출근",
+    "사무실",
+    "재택",
+    "커피"
+   ],
+   "query": "tired worker evening",
+   "path": "photos/office/pixabay_814952.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "cat, tired, yawn, nature, stretch, domestic cat, pet, sleepy, animal, feline, portrait, cat portrait",
+   "credit": "jonathansautter",
+   "page": "https://pixabay.com/photos/cat-tired-yawn-stretch-814952/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10594470",
+   "slug": "japan_travel",
+   "ko": [
+    "일본",
+    "일본여행",
+    "도쿄",
+    "오사카",
+    "교토",
+    "후쿠오카",
+    "삿포로"
+   ],
+   "query": "fukuoka city",
+   "path": "photos/japan_travel/pixabay_10594470.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "amsterdam, canal, city, architecture, house, water, bridge, netherlands, old buildings, nature, clouds, reflection, evening, sunset, tourist spot, historic city, travel, North Holland, Amsterdam, Netherlands",
+   "credit": "alessandra1barbieri",
+   "page": "https://pixabay.com/photos/amsterdam-canal-city-architecture-10594470/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_8088588",
+   "slug": "overseas_travel",
+   "ko": [
+    "해외여행",
+    "동남아",
+    "유럽",
+    "휴양지",
+    "베트남",
+    "태국"
+   ],
+   "query": "vietnam beach",
+   "path": "photos/overseas_travel/pixabay_8088588.jpg",
+   "w": 1280,
+   "h": 720,
+   "alt": "man, fisherman, beach, shore, fishing, nature, sea, mui ne, vietnam",
+   "credit": "ambam_gorilla",
+   "page": "https://pixabay.com/photos/man-fisherman-beach-shore-fishing-8088588/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10598922",
+   "slug": "overseas_travel",
+   "ko": [
+    "해외여행",
+    "동남아",
+    "유럽",
+    "휴양지",
+    "베트남",
+    "태국"
+   ],
+   "query": "da nang beach",
+   "path": "photos/overseas_travel/pixabay_10598922.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "sea, ocean, beach, waves, water, summer, bikini, woman, girl, swimsuit, nature, black hair, motion, bathing, swimming, blue swimsuit, hair flip, summer fun, relaxation, activity, Vietnam, Da Nang",
+   "credit": "hongquan7749",
+   "page": "https://pixabay.com/photos/sea-ocean-beach-waves-water-10598922/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_2357980",
+   "slug": "travel_prep",
+   "ko": [
+    "여행준비",
+    "짐싸기",
+    "캐리어",
+    "여권",
+    "여행자보험",
+    "체크리스트"
+   ],
+   "query": "travel essentials flat lay",
+   "path": "photos/travel_prep/pixabay_2357980.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "skincare, coconut oil, therapy, exotic, treatment, spa, body, healthy, cosmetic, fresh, tropical, aromatherapy, skincare, skincare, skincare, spa, spa, spa, spa, spa",
+   "credit": "dungthuyvunguyen",
+   "page": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
+   "provider": "pixabay",
+   "added": "2026-12-14"
   }
  ],
- "updated": "2026-12-07 01:43",
- "count": 2478
+ "updated": "2026-12-14 08:55",
+ "count": 2494
 }
