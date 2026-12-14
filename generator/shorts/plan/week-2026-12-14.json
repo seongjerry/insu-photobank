@@ -521,7 +521,7 @@
    "format": "one_sheet",
    "experiment": "디자인: 9초 한 장 목록 화면을 왼쪽 항목, 오른쪽 금액 두 열 표로",
    "status": "produced",
-   "note": "오늘 13:00 queue 비어 있어 오늘부터. 9점, 금액은 국세청 자료로 재확인",
+   "note": "오늘 13:00 queue 비어 있어 오늘부터. 9점, 금액은 국세청 자료로 재확인 / 13:02 publish 직접 실행: 유튜브 게시(j2ifoaSVbvk), 인스타는 메타 일시 오류(HTTP 500, is_transient, 5초 안에 실패해 게시 전 단계)라 approved 로 되돌려 재시도",
    "voice": "ko-KR-SunHiNeural",
    "ep": "ep48",
    "produced_at": "2026-12-14T12:15:00+09:00",
