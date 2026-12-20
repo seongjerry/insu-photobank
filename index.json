@@ -49871,8 +49871,164 @@
    "page": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
    "provider": "pixabay",
    "added": "2026-12-14"
+  },
+  {
+   "id": "pixabay_10612127",
+   "slug": "hospital",
+   "ko": [
+    "병원",
+    "진료",
+    "의사",
+    "검진"
+   ],
+   "query": "doctor stethoscope",
+   "path": "photos/hospital/pixabay_10612127.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "doctor, stethoscope, white coat, medicine, healthcare, medical, diagnosis, examination, care, clinic, hospital, hand, medical instrument, tube, chestpiece, auscultation, medical professional, blue shirt, professionalism, health check",
+   "credit": "erwinbosman",
+   "page": "https://pixabay.com/photos/doctor-stethoscope-healthcare-10612127/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_1851178",
+   "slug": "medicine",
+   "ko": [
+    "약",
+    "처방",
+    "약국",
+    "복용"
+   ],
+   "query": "taking pill water",
+   "path": "photos/medicine/pixabay_1851178.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "medication, tablet, pill, capsule, blister-pack, pharmaceutical, pharmacy, prescription, drug, medicine, healthcare, medical, treatment, dosage, supplement, painkiller, antibiotic, background, closeup, heap",
+   "credit": "Pexels",
+   "page": "https://pixabay.com/photos/medications-tablets-medicine-cure-1851178/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_10609804",
+   "slug": "saving",
+   "ko": [
+    "생활비",
+    "절약",
+    "가계부",
+    "장보기",
+    "할인"
+   ],
+   "query": "piggy bank coins",
+   "path": "photos/saving/pixabay_10609804.jpg",
+   "w": 1280,
+   "h": 956,
+   "alt": "piggy bank, piglet, saving, money, personal finance, coin, copper coin, budget, economy, moneybox, bank, money saving, financial planning, investment, wooden table, rustic wood, pink, natural light, interior, photography",
+   "credit": "VIMAG",
+   "page": "https://pixabay.com/photos/money-saving-finance-savings-pork-10609804/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_1562091",
+   "slug": "weather",
+   "ko": [
+    "날씨",
+    "비",
+    "눈",
+    "한파",
+    "미세먼지"
+   ],
+   "query": "windy autumn street",
+   "path": "photos/weather/pixabay_1562091.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "woman, beach, coast, shore, sand, rock, landscape, outdoor, summer, vacation, travel, fashion, sweater, backless, blonde, tattoo, windy, relaxation, nature, lifestyle",
+   "credit": "thatsphotography",
+   "page": "https://pixabay.com/photos/girl-woman-beach-female-summer-1562091/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_1804436",
+   "slug": "daily_health",
+   "ko": [
+    "건강습관",
+    "물",
+    "손씻기",
+    "스트레칭",
+    "비타민"
+   ],
+   "query": "healthy breakfast table",
+   "path": "photos/daily_health/pixabay_1804436.jpg",
+   "w": 1280,
+   "h": 955,
+   "alt": "breakfast, orange-juice, bread, wholegrain, guacamole, olive, feta, sun-dried-tomato, healthy, food, plate, table, wooden, fresh, snack, morning, gourmet, vegetarian, top-view, rustic",
+   "credit": "Einladung_zum_Essen",
+   "page": "https://pixabay.com/photos/breakfast-orange-juice-loaf-1804436/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_10604148",
+   "slug": "holiday",
+   "ko": [
+    "명절",
+    "크리스마스",
+    "연말",
+    "선물",
+    "새해"
+   ],
+   "query": "christmas tree lights home",
+   "path": "photos/holiday/pixabay_10604148.jpg",
+   "w": 1280,
+   "h": 543,
+   "alt": "Christmas, woman, gift, present, Christmas tree, holiday, festive, smiling, portrait, sweater, cozy, home, winter, wrapped gift, ribbon, fireplace, celebration, joy, warm light, banner",
+   "credit": "Suraajm20",
+   "page": "https://pixabay.com/photos/christmas-woman-gift-holiday-10604148/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_10606974",
+   "slug": "housing",
+   "ko": [
+    "집",
+    "아파트",
+    "이사",
+    "인테리어",
+    "전세"
+   ],
+   "query": "apartment building korea",
+   "path": "photos/housing/pixabay_10606974.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "Seoul, South Korea, Bukhansan, mountain, cityscape, apartment, high-rise, residential, urban, skyline, panorama, landscape, blue sky, clear day, urban sprawl, architecture, building, forest, hillside, travel, Seoul, South Korea",
+   "credit": "heeungjm",
+   "page": "https://pixabay.com/photos/seoul-south-korea-bukhan-mountains-10606974/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_10614816",
+   "slug": "pet",
+   "ko": [
+    "반려동물",
+    "강아지",
+    "고양이"
+   ],
+   "query": "cat window home",
+   "path": "photos/pet/pixabay_10614816.jpg",
+   "w": 1280,
+   "h": 859,
+   "alt": "cat, ginger cat, long-haired cat, domestic cat, feline, window, windowsill, snowfall, snow, winter, indoors, home, cozy, knitted blanket, warm light, looking outside, fluffy, pet, peaceful, nature",
+   "credit": "High_Res_Gallery",
+   "page": "https://pixabay.com/photos/cat-ginger-cat-snow-winter-10614816/",
+   "provider": "pixabay",
+   "added": "2026-12-20"
   }
  ],
- "updated": "2026-12-14 08:55",
- "count": 2494
+ "updated": "2026-12-20 23:05",
+ "count": 2502
 }
