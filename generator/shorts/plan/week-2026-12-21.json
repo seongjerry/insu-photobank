@@ -1,6 +1,6 @@
 {
  "week_start": "2026-12-21",
- "status": "proposed",
+ "status": "selected",
  "proposed_at": "2026-12-21T07:51:24+09:00",
  "deadline": "2026-12-21T12:00:00+09:00",
  "need_reels": 7,
@@ -453,6 +453,94 @@
   "upload_time_test": "한 편만 올리는 시각을 13:00에서 20:00으로 바꿔 보는 안. 본부장님이 \"시각 실험 OK\"라고 답한 경우에만 적용. 2주째 토큰 문제로 모든 편이 늦게 올라가 의도한 비교가 되지 않음"
  },
  "no_auto_select": [],
- "selected": null,
- "schedule": null
+ "selected": {
+  "reels": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "carousels": [
+   1,
+   2,
+   3
+  ],
+  "by": "auto",
+  "reason": "12:00까지 답장 없음. 점수 순, 같은 영역 2편 이하, 새 영역 5편(1,3,4,6,7), 새 컨셉 2편(2 금액 계단형, 7 만약에 시뮬레이션형). 점수 8 동점은 새 영역 우선, 그다음 2배 넘김 영역(노후·연금) 순. product 후보 없음"
+ },
+ "schedule": [
+  {
+   "date": "2026-12-21",
+   "day": "월",
+   "reel": 1,
+   "time": "13:00",
+   "experiment": "",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-22",
+   "day": "화",
+   "reel": 4,
+   "time": "13:00",
+   "experiment": "flow",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-23",
+   "day": "수",
+   "reel": 8,
+   "time": "13:00",
+   "experiment": "",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-24",
+   "day": "목",
+   "reel": 3,
+   "time": "13:00",
+   "experiment": "",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-25",
+   "day": "금",
+   "reel": 7,
+   "time": "13:00",
+   "experiment": "",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-26",
+   "day": "토",
+   "reel": 2,
+   "time": "13:00",
+   "experiment": "design",
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-27",
+   "day": "일",
+   "reel": 6,
+   "time": "13:00",
+   "experiment": "",
+   "status": "planned"
+  }
+ ],
+ "selected_at": "2026-12-21T12:15:00+09:00",
+ "schedule_note": "연말 마감이 있는 주제(1 연말정산, 4 12월 결빙, 8 12월 연금저축 납입)를 앞에. 빙판 두 편(4,3)은 떨어뜨림. 디자인 실험(두 열 표)은 10번이 빠져 2번 증여세 금액 목록 장면에, 문장 흐름 실험은 4번에 적용. 예비 1순위는 9번, 그다음 12번, 15번(2번과 같은 날 금지)",
+ "carousels_selected": {
+  "selected": [
+   1,
+   2,
+   3
+  ],
+  "assign": {
+   "2026-12-23": 1,
+   "2026-12-25": 2,
+   "spare": 3
+  }
+ }
 }
