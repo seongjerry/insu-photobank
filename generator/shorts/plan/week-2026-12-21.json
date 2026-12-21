@@ -478,7 +478,8 @@
    "reel": 1,
    "time": "13:00",
    "experiment": "",
-   "status": "planned"
+   "status": "produced",
+   "ep": "ep55"
   },
   {
    "date": "2026-12-22",
