@@ -487,7 +487,8 @@
    "reel": 4,
    "time": "13:00",
    "experiment": "flow",
-   "status": "planned"
+   "status": "produced",
+   "ep": "ep56"
   },
   {
    "date": "2026-12-23",
