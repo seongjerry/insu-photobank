@@ -502,10 +502,13 @@
   {
    "date": "2026-12-24",
    "day": "목",
-   "reel": 3,
+   "reel": 9,
    "time": "13:00",
    "experiment": "",
-   "status": "planned"
+   "status": "produced",
+   "ep": "ep58",
+   "replaced_from": 3,
+   "replace_reason": "3번 precheck(법률신문 외 두 번째 출처) 12/24에도 미확인, 예비 1순위 9번으로 교체"
   },
   {
    "date": "2026-12-25",
