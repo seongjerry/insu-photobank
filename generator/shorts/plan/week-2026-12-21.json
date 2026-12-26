@@ -525,7 +525,8 @@
    "reel": 2,
    "time": "13:00",
    "experiment": "design",
-   "status": "planned"
+   "status": "produced",
+   "ep": "ep60"
   },
   {
    "date": "2026-12-27",
