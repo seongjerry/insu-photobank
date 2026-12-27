@@ -36,9 +36,11 @@ if ids and os.environ.get("YT_REFRESH_TOKEN"):
         tok = json.loads(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", urllib.parse.urlencode({
             "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
             "refresh_token": "".join(os.environ["YT_REFRESH_TOKEN"].split()), "grant_type": "refresh_token"}).encode()), timeout=60).read())["access_token"]
-        r = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode({"part": "statistics,status,snippet", "id": ",".join(i for _, i in ids)}), headers={"Authorization": f"Bearer {tok}"})
-        for v in json.loads(urllib.request.urlopen(r, timeout=60).read()).get("items", []):
-            out["youtube"].append({"yt_id": v["id"], "title": v["snippet"]["title"][:80], "privacy": v["status"]["privacyStatus"], **v.get("statistics", {})})
+        yt_ids = [i for _, i in ids]
+        for n in range(0, len(yt_ids), 50):  # videos.list 는 한 번에 ID 50개까지만 받는다
+            r = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode({"part": "statistics,status,snippet", "id": ",".join(yt_ids[n:n + 50])}), headers={"Authorization": f"Bearer {tok}"})
+            for v in json.loads(urllib.request.urlopen(r, timeout=60).read()).get("items", []):
+                out["youtube"].append({"yt_id": v["id"], "title": v["snippet"]["title"][:80], "privacy": v["status"]["privacyStatus"], **v.get("statistics", {})})
     except Exception as e:
         out["errors"].append({"youtube": str(getattr(e, "read", lambda: str(e).encode())().decode() if hasattr(e, "read") else e)[:300]})
 p = ROOT / f"publish/insights/{datetime.date.today().isoformat()}.json"; p.write_text(json.dumps(out, ensure_ascii=False, indent=1))
