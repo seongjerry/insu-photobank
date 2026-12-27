@@ -534,7 +534,8 @@
    "reel": 6,
    "time": "13:00",
    "experiment": "",
-   "status": "planned"
+   "status": "produced",
+   "ep": "ep61"
   }
  ],
  "selected_at": "2026-12-21T12:15:00+09:00",
