@@ -50027,8 +50027,289 @@
    "page": "https://pixabay.com/photos/cat-ginger-cat-snow-winter-10614816/",
    "provider": "pixabay",
    "added": "2026-12-20"
+  },
+  {
+   "id": "pixabay_10619299",
+   "slug": "heart",
+   "ko": [
+    "심장",
+    "혈압",
+    "뇌졸중",
+    "혈관"
+   ],
+   "query": "chest pain man",
+   "path": "photos/heart/pixabay_10619299.jpg",
+   "w": 1280,
+   "h": 714,
+   "alt": "chest pain, heart attack, cardiac emergency, heart disease, cardiac, man, hand, chest, pain, blue shirt, t-shirt, health, medical, symptom, distress, cardiovascular, coronary, discomfort, outdoor, adult",
+   "credit": "geralt",
+   "page": "https://pixabay.com/photos/chest-pain-blue-t-shirt-man-health-10619299/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10622717",
+   "slug": "exercise",
+   "ko": [
+    "헬스",
+    "근력",
+    "스트레칭",
+    "요가"
+   ],
+   "query": "dumbbell home workout",
+   "path": "photos/exercise/pixabay_10622717.jpg",
+   "w": 1280,
+   "h": 956,
+   "alt": "yoga mat, dumbbell, water bottle, fitness, workout, exercise, home gym, wellness, healthy lifestyle, strength training, yoga, pilates, sports equipment, wooden floor, sunlight, indoors, minimalism, hydration, sports bottle, still life",
+   "credit": "VIMAG",
+   "page": "https://pixabay.com/photos/generated-by-ai-10622717/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10587559",
+   "slug": "family",
+   "ko": [
+    "가족",
+    "아이",
+    "자녀",
+    "집"
+   ],
+   "query": "korean family home",
+   "path": "photos/family/pixabay_10587559.jpg",
+   "w": 1280,
+   "h": 854,
+   "alt": "puppy, golden retriever, dog, domestic animal, pet, canine, cream fur, coat, animal portrait, young animal, cute, soft, gaze, sitting, blanket, indoors, home, companion, family, photography",
+   "credit": "JACLOU-DL",
+   "page": "https://pixabay.com/photos/puppy-golden-retriever-dog-cute-10587559/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_2593577",
+   "slug": "home_heating",
+   "ko": [
+    "난방",
+    "보일러",
+    "겨울집",
+    "난방비",
+    "보온"
+   ],
+   "query": "warm socks blanket sofa",
+   "path": "photos/home_heating/pixabay_2593577.jpg",
+   "w": 1280,
+   "h": 863,
+   "alt": "coffee, book, reading, bed, sock, cozy, blanket, bedding, mug, hot-drink, relaxation, home, indoors, autumn, warm, comfort, leisure, morning, light, hygge",
+   "credit": "StockSnap",
+   "page": "https://pixabay.com/photos/coffee-hot-drink-bean-spoon-cup-2593577/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10618136",
+   "slug": "cleaning",
+   "ko": [
+    "청소",
+    "살림",
+    "세탁",
+    "정리",
+    "곰팡이"
+   ],
+   "query": "cleaning home spray cloth",
+   "path": "photos/cleaning/pixabay_10618136.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "cleaning, cleaning-supply, housekeeping, household, hygiene, sanitation, flat-lay, white-background, sponge, rubber-glove, spray-bottle, detergent, toilet-brush, scrub-brush, hand-brush, squeegee, microfiber-cloth, cleaning-cloth, bottle, domestic",
+   "credit": "Corgi22164",
+   "page": "https://pixabay.com/photos/cleaning-tools-gloves-cloth-sponge-10618136/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_4076727",
+   "slug": "appliance",
+   "ko": [
+    "가전",
+    "가습기",
+    "공기청정기",
+    "전기",
+    "제품"
+   ],
+   "query": "humidifier room steam",
+   "path": "photos/appliance/pixabay_4076727.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "aromatherapy, diffuser, humidifier, essential-oil, mist, vapor, wellness, relaxation, spa, home, interior, wooden, woodgrain, ultrasonic, air, ambient, calm, zen, purifier, device",
+   "credit": "asundermeier",
+   "page": "https://pixabay.com/photos/aroma-fragrance-diffuser-humidifier-4076727/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_6826687",
+   "slug": "energy",
+   "ko": [
+    "전기요금",
+    "가스요금",
+    "에너지",
+    "절약",
+    "계량기"
+   ],
+   "query": "led lamp switch",
+   "path": "photos/energy/pixabay_6826687.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "lantern, sea, heaven, beach, water, clouds, tree, riverbank, nature, myfestiveseason, germany, lantern, lantern, lantern, lantern, sea, heaven, heaven, beach, beach, beach, tree, nature, nature, nature, nature, nature",
+   "credit": "2780243",
+   "page": "https://pixabay.com/photos/lantern-sea-heaven-beach-water-6826687/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10618056",
+   "slug": "saving",
+   "ko": [
+    "생활비",
+    "절약",
+    "가계부",
+    "장보기",
+    "할인"
+   ],
+   "query": "receipt calculator household",
+   "path": "photos/saving/pixabay_10618056.jpg",
+   "w": 1280,
+   "h": 1280,
+   "alt": "budgeting, personal finance, calculator, notebook, wallet, coin, cash, receipt, envelope, pen, saving, expense, accounting, ledger, stationery, flat lay, banking, payment, money management, blank card",
+   "credit": "Corgi22164",
+   "page": "https://pixabay.com/photos/stationery-notebook-calculator-10618056/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_1614822",
+   "slug": "daily_health",
+   "ko": [
+    "건강습관",
+    "물",
+    "손씻기",
+    "스트레칭",
+    "비타민"
+   ],
+   "query": "healthy breakfast table",
+   "path": "photos/daily_health/pixabay_1614822.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "orange-juice, juice, orange, citrus, glass, beverage, fresh, healthy, vitamin-c, fruit, breakfast, refreshment, natural, homemade, squeezed, wooden-table, cutting-board, juicer, pulp, summer",
+   "credit": "stevepb",
+   "page": "https://pixabay.com/photos/fresh-orange-juice-squeezed-1614822/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10618439",
+   "slug": "holiday",
+   "ko": [
+    "명절",
+    "크리스마스",
+    "연말",
+    "선물",
+    "새해"
+   ],
+   "query": "christmas tree lights home",
+   "path": "photos/holiday/pixabay_10618439.jpg",
+   "w": 1280,
+   "h": 698,
+   "alt": "burglar, burglary, crowbar, break-in, intruder, home security, Christmas, Christmas tree, wreath, holiday light, window, snow, night, crime, theft, home invasion, silhouette, indoor, safety, prevention",
+   "credit": "Suraajm20",
+   "page": "https://pixabay.com/photos/burglar-christmas-security-crime-10618439/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10621761",
+   "slug": "housing",
+   "ko": [
+    "집",
+    "아파트",
+    "이사",
+    "인테리어",
+    "전세"
+   ],
+   "query": "home renovation paint",
+   "path": "photos/housing/pixabay_10621761.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "woman, painter, paint-roller, wall, white-paint, home-renovation, interior, decorating, home-improvement, renovation, painting, contractor, workwear, cap, smiling, tool, craftsmanship, diy, fresh-paint, indoors",
+   "credit": "SFX_MUSIC_AND_PHOTOS",
+   "page": "https://pixabay.com/photos/painting-woman-smile-roller-10621761/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_4021817",
+   "slug": "japan_travel",
+   "ko": [
+    "일본",
+    "일본여행",
+    "도쿄",
+    "오사카",
+    "교토",
+    "후쿠오카",
+    "삿포로"
+   ],
+   "query": "japanese ramen shop",
+   "path": "photos/japan_travel/pixabay_4021817.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "chef, serving, ramen, food, enjoy, tasty, noodles, presentation, plate, cook, eat, meal, japan, gourmet, oslo, norway, restaurant, healthy, dinner, brown restaurant, brown presentation, brown dinner, brown chef, chef, chef, chef, chef, chef",
+   "credit": "5529919",
+   "page": "https://pixabay.com/photos/chef-serving-ramen-food-enjoy-4021817/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_10617677",
+   "slug": "japan_shopping",
+   "ko": [
+    "일본쇼핑",
+    "돈키호테",
+    "드럭스토어",
+    "일본과자",
+    "기념품",
+    "편의점"
+   ],
+   "query": "skincare products shelf",
+   "path": "photos/japan_shopping/pixabay_10617677.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "skincare, serum, dropper, bottle, amber-glass, cosmetic, packaging, blank-label, product-mockup, beauty, facial-care, glass, minimalist, luxury, beige, neutral-background, pedestal, stone, product-photography, wellness",
+   "credit": "avtar9w",
+   "page": "https://pixabay.com/photos/serum-skincare-cosmetic-beauty-10617677/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pixabay_1005477",
+   "slug": "currency",
+   "ko": [
+    "환전",
+    "엔화",
+    "환율",
+    "외화",
+    "달러",
+    "해외결제"
+   ],
+   "query": "japanese yen money wallet",
+   "path": "photos/currency/pixabay_1005477.jpg",
+   "w": 1280,
+   "h": 853,
+   "alt": "euro, banknote, money, cash, currency, finance, payment, wealth, savings, budget, banking, economy, business, european, fifty-euro, closeup, pile, paper-money, wallet, investment",
+   "credit": "moerschy",
+   "page": "https://pixabay.com/photos/money-banknotes-euro-banknote-1005477/",
+   "provider": "pixabay",
+   "added": "2026-12-27"
   }
  ],
- "updated": "2026-12-20 23:05",
- "count": 2502
+ "updated": "2026-12-27 23:29",
+ "count": 2516
 }
