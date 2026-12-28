@@ -483,7 +483,8 @@
    "reel": 1,
    "time": "13:00",
    "experiment": "design",
-   "status": "scheduled"
+   "status": "produced",
+   "ep": "ep62"
   },
   {
    "date": "2026-12-29",
