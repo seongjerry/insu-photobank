@@ -492,7 +492,8 @@
    "reel": 2,
    "time": "13:00",
    "experiment": "flow",
-   "status": "scheduled"
+   "status": "produced",
+   "ep": "ep63"
   },
   {
    "date": "2026-12-30",
