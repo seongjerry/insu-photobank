@@ -501,7 +501,8 @@
    "reel": 5,
    "time": "13:00",
    "experiment": "",
-   "status": "scheduled"
+   "status": "produced",
+   "ep": "ep64"
   },
   {
    "date": "2026-12-31",
