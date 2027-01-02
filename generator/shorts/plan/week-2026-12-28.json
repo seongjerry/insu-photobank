@@ -528,7 +528,8 @@
    "reel": 4,
    "time": "13:00",
    "experiment": "",
-   "status": "scheduled"
+   "status": "produced",
+   "ep": "ep67"
   },
   {
    "date": "2027-01-03",
